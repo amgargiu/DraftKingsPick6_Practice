@@ -1,12 +1,12 @@
 [
     {
-        "homeTeam": "ATL",
-        "awayTeam": "PHI",
-        "time": "7:00 pm ET"
+        "homeTeam": "DET",
+        "awayTeam": "BOS",
+        "time": "7:30 pm ET"
     },
     {
-        "homeTeam": "DAL",
-        "awayTeam": "SAS",
-        "time": "9:30 pm ET"
+        "homeTeam": "POR",
+        "awayTeam": "MEM",
+        "time": "10:00 pm ET"
     }
 ]

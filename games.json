@@ -1,22 +1,12 @@
 [
     {
-        "homeTeam": "IND",
-        "awayTeam": "MIA",
+        "homeTeam": "ATL",
+        "awayTeam": "BOS",
         "time": "7:00 pm ET"
     },
     {
-        "homeTeam": "TOR",
-        "awayTeam": "CHA",
-        "time": "7:30 pm ET"
-    },
-    {
-        "homeTeam": "CHI",
-        "awayTeam": "BKN",
-        "time": "8:00 pm ET"
-    },
-    {
-        "homeTeam": "NOP",
-        "awayTeam": "GSW",
-        "time": "8:00 pm ET"
+        "homeTeam": "MEM",
+        "awayTeam": "SAS",
+        "time": "9:30 pm ET"
     }
 ]

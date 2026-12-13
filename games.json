@@ -1,42 +1,32 @@
 [
     {
-        "homeTeam": "MEM",
-        "awayTeam": "MIL",
+        "homeTeam": "BKN",
+        "awayTeam": "BOS",
+        "time": "3:00 pm ET"
+    },
+    {
+        "homeTeam": "OKC",
+        "awayTeam": "TOR",
+        "time": "3:30 pm ET"
+    },
+    {
+        "homeTeam": "IND",
+        "awayTeam": "DET",
         "time": "5:00 pm ET"
     },
     {
-        "homeTeam": "WAS",
-        "awayTeam": "CHA",
+        "homeTeam": "CHI",
+        "awayTeam": "HOU",
+        "time": "6:00 pm ET"
+    },
+    {
+        "homeTeam": "SAS",
+        "awayTeam": "LAC",
         "time": "7:00 pm ET"
     },
     {
-        "homeTeam": "PHI",
-        "awayTeam": "ORL",
-        "time": "7:30 pm ET"
-    },
-    {
-        "homeTeam": "CLE",
-        "awayTeam": "GSW",
-        "time": "8:00 pm ET"
-    },
-    {
-        "homeTeam": "MIA",
-        "awayTeam": "NYK",
-        "time": "8:30 pm ET"
-    },
-    {
-        "homeTeam": "PHX",
-        "awayTeam": "MIN",
+        "homeTeam": "SAC",
+        "awayTeam": "NOP",
         "time": "9:00 pm ET"
-    },
-    {
-        "homeTeam": "UTA",
-        "awayTeam": "DEN",
-        "time": "9:30 pm ET"
-    },
-    {
-        "homeTeam": "POR",
-        "awayTeam": "ATL",
-        "time": "10:00 pm ET"
     }
 ]

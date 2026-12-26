@@ -1,1 +1,42 @@
-[]
+[
+    {
+        "homeTeam": "WAS",
+        "awayTeam": "POR",
+        "time": "1:00 pm ET"
+    },
+    {
+        "homeTeam": "ATL",
+        "awayTeam": "CHA",
+        "time": "3:30 pm ET"
+    },
+    {
+        "homeTeam": "UTA",
+        "awayTeam": "IND",
+        "time": "5:00 pm ET"
+    },
+    {
+        "homeTeam": "BKN",
+        "awayTeam": "NOP",
+        "time": "6:00 pm ET"
+    },
+    {
+        "homeTeam": "ORL",
+        "awayTeam": "TOR",
+        "time": "7:00 pm ET"
+    },
+    {
+        "homeTeam": "CHI",
+        "awayTeam": "DET",
+        "time": "8:00 pm ET"
+    },
+    {
+        "homeTeam": "DAL",
+        "awayTeam": "PHX",
+        "time": "8:00 pm ET"
+    },
+    {
+        "homeTeam": "LAC",
+        "awayTeam": "MEM",
+        "time": "10:30 pm ET"
+    }
+]
